@@ -1,2 +1,3 @@
-# blnq-madge-demo
-Created with Blnq Studio
+# Incident Hub - Dashboard
+
+Created with [Blnq Studio](https://blnq.studio/e/5efAdeL)
